@@ -1,0 +1,6 @@
+{
+  "name": "Cartoon World",
+  "description": "A magical, colorful, and interactive cartoon universe for kids featuring Top 5 Most Loved Cartoons, official YouTube episode embeds, video gallery, and the Catch the Falling Stars mini-game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
